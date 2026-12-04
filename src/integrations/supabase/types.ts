@@ -31,6 +31,7 @@ export type Database = {
           ticket_number: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category?: string | null
           created_at?: string
@@ -70,18 +71,19 @@ export type Database = {
           classification: string
           created_at: string
           id: string
-          indicators: Json
+          indicators: NonNullable<Json>
           listing_category: string
           listing_description: string
           listing_price: number
           listing_title: string
           recommendation: string
         }
+        ComputedFields: never
         Insert: {
           classification: string
           created_at?: string
           id?: string
-          indicators?: Json
+          indicators?: NonNullable<Json>
           listing_category: string
           listing_description: string
           listing_price: number
@@ -92,7 +94,7 @@ export type Database = {
           classification?: string
           created_at?: string
           id?: string
-          indicators?: Json
+          indicators?: NonNullable<Json>
           listing_category?: string
           listing_description?: string
           listing_price?: number
